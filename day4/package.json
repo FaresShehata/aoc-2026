@@ -1,0 +1,14 @@
+{
+  "name": "day4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsc -p . && tsx day4.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "ts-command-line-args": "^2.5.1",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
