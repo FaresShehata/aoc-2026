@@ -1,0 +1,5 @@
+#!/usr/bin/sh
+
+. "$(dirname "$0")/ensure-image.sh"
+
+docker run -it --rm -v "$PWD":/work -w /work "$IMAGE" runghc ./day6.hs "$@"

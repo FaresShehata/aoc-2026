@@ -1,3 +1,0 @@
-#!/usr/bin/sh
-
-docker run -it --rm -v "$PWD":/work -w /work haskell:latest runghc $@
