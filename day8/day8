@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Run Day8.java in a JDK container. Arguments are passed through to the program.
+# The day8 directory is mounted at /app (the working dir), so e.g. `./day8 input.txt` works.
+set -euo pipefail
+
+dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+exec docker run --rm -i \
+    --user "$(id -u):$(id -g)" \
+    -v "$dir":/app -w /app \
+    eclipse-temurin:21-jdk \
+    java Day8.java "$@"
